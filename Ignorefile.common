@@ -1,0 +1,59 @@
+# Reoccuring directories we do not want to search
+
+# Version control internals
+.git
+.svn
+.hg
+
+# Caches
+.cache
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.tox
+.nyc_output
+.sass-cache
+.parcel-cache
+.gradle
+
+# Dependencies and package managers
+node_modules
+.node_modules
+.cargo
+.npm
+.yarn
+.pnpm-store
+.m2
+.ivy2
+vendor
+bower_components
+Pods
+
+# Virtual environments
+.venv
+venv
+env
+virtualenv
+miniconda3
+
+# Build output
+target
+build
+dist
+out
+bin
+obj
+CMakeFiles
+cmake-build-debug
+cmake-build-release
+.next
+.nuxt
+.svelte-kit
+.angular
+.terraform
+
+# Coverage and editors
+coverage
+.idea
+.vscode-server

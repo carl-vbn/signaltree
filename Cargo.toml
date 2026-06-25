@@ -1,0 +1,14 @@
+[package]
+name = "signaltree"
+version = "0.1.0"
+edition = "2021"
+description = "Scan a file system for duplicate directories and high-signal directories"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+ignore = "0.4"
+blake3 = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
